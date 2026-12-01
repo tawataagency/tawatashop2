@@ -1,0 +1,6 @@
+{
+  "name": "تاواتا | TAWATA",
+  "description": "پیش‌نمایش فروشگاه اینترنتی تاواتا — موبایل، گجت و لوازم جانبی با شعار «تکنولوژی، به سبک تو»",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
